@@ -1,0 +1,4 @@
+3c31860d371a1a1570045124bc3612e967e4d9bb3c8391ad7c20d4a14cfee065  boot-bakasu-umi.img
+a63969ba6bcc3c7a7dd5572e78bd9c897e04cafe596ca780c71544a6f3ffb580  boot-bakasu-umi-nosusfs.img
+c0691ae20e32fc8e33b0f00fd3258d3e77cb4e8260bf2678dad54a26d564de24  BakaSU-Manager.apk
+09ee5f039ccea27d92a9f0dfaa140f0140fe9297b78587ea5be898b90c9adc4a  umi-BakaSU-SUSFS-v1.0.0.zip

@@ -1,0 +1,6 @@
+*.log
+release/
+boot-bakasu-umi.img
+boot-bakasu-umi-nosusfs.img
+BakaSU-Manager.apk
+umi-*.zip
